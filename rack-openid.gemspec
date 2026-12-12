@@ -172,7 +172,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency("minitest-focus", "~> 1.4")
   spec.add_development_dependency("minitest-rg", ">= 5")
   spec.add_development_dependency("rack-session", ">= 2")
-  spec.add_development_dependency("rots", "~> 1.0")
+  spec.add_development_dependency("rots", "~> 1.1")
   spec.add_development_dependency("rubocop-lts", "~> 18.2", ">= 18.2.1")
   spec.add_development_dependency("rubocop-minitest", "~> 0.36")
   spec.add_development_dependency("rubocop-packaging", "~> 0.5", ">= 0.5.2")
