@@ -1,5 +1,5 @@
 {
-  "- gem: rubocop-packaging\ndirect: rack-openid2.gemspec": [
+  "- gem: rubocop-packaging\ndirect: rack-openid.gemspec": [
     {
       "file": ".structuredmerge/kettle-jem.yml",
       "lines": [
@@ -8,16 +8,7 @@
       ]
     }
   ],
-  "- ruby: \"ruby\"\nappraisal: \"current\"": [
-    {
-      "file": ".github/workflows/current.yml",
-      "lines": [
-        41,
-        47
-      ]
-    }
-  ],
-  "action: remove_modular_gem\nreason: \"rack-openid2.gemspec owns this style dependency.\"": [
+  "action: remove_modular_gem\nreason: \"rack-openid.gemspec owns this style dependency.\"": [
     {
       "file": ".structuredmerge/kettle-jem.yml",
       "lines": [
@@ -36,7 +27,7 @@
       ]
     }
   ],
-  "direct: rack-openid2.gemspec\nmodular: gemfiles/modular/style.gemfile": [
+  "direct: rack-openid.gemspec\nmodular: gemfiles/modular/style.gemfile": [
     {
       "file": ".structuredmerge/kettle-jem.yml",
       "lines": [
@@ -44,15 +35,6 @@
         119,
         124,
         134
-      ]
-    }
-  ],
-  "exec_cmd: \"kettle-test\"\nrubygems: latest": [
-    {
-      "file": ".github/workflows/current.yml",
-      "lines": [
-        44,
-        50
       ]
     }
   ],
@@ -68,19 +50,19 @@
   ],
   "out != \"\" { print > out }\n' \"$bundle\"": [
     {
-      "file": ".github/workflows/current.yml",
+      "file": ".github/workflows/platforms.yml",
       "lines": [
-        95,
-        124
+        91,
+        120
       ]
     }
   ],
   "subject=\"$(openssl x509 -in \"$file\" -noout -subject 2>/dev/null || true)\"\nif [ -n \"$subject\" ] && matches \"$subject\"; then": [
     {
-      "file": ".github/workflows/current.yml",
+      "file": ".github/workflows/platforms.yml",
       "lines": [
-        103,
-        127
+        99,
+        123
       ]
     }
   ]
