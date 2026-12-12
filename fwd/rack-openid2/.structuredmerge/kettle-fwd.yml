@@ -1,0 +1,11 @@
+# kettle-fwd configuration (hand-written reference; kettle-fwd must reproduce this gem).
+fwd_gem: rack-openid2
+canonical_gem: rack-openid
+canonical_requirement: "~> 2.1"
+canonical_entrypoint: rack-openid
+namespaces: []
+require_paths: auto
+executables: auto
+post_install_message: true
+runtime_warning: false
+tag_prefix: "rack-openid2/"

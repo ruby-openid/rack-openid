@@ -22,14 +22,14 @@ gem_version =
   end
 
 Gem::Specification.new do |spec|
-  spec.name = "rack-openid2"
+  spec.name = "rack-openid"
   spec.version = gem_version
   spec.authors = ["Joshua Peek", "Bob Zoller", "Daniel Shelton", "Nat Budin", "nov matake", "Kenny Buckler", "Greg Gershman", "grosser", "Mike Dillon", "Richard Wilson", "Peter H. Boling", "Annibelle Boling"]
   spec.email = ["floss@galtzo.com"]
 
-  spec.summary = "🚪 Provides a more HTTPish API around the ruby-openid2 library"
-  spec.description = "🚪 Provides a more HTTPish API around the ruby-openid2 library"
-  spec.homepage = "https://github.com/ruby-openid/rack-openid2"
+  spec.summary = "🚪 Provides a more HTTPish API around the ruby-openid library"
+  spec.description = "🚪 Provides a more HTTPish API around the ruby-openid library"
+  spec.homepage = "https://github.com/ruby-openid/rack-openid"
   spec.licenses = ["MIT"]
   spec.required_ruby_version = ">= 2.7.0"
 
@@ -51,7 +51,7 @@ Gem::Specification.new do |spec|
     end
   end
 
-  spec.metadata["homepage_uri"] = "https://rack-openid2.galtzo.com"
+  spec.metadata["homepage_uri"] = "https://rack-openid.galtzo.com"
   spec.metadata["source_code_uri"] = "#{spec.homepage}/tree/v#{spec.version}"
   spec.metadata["changelog_uri"] = "#{spec.homepage}/blob/v#{spec.version}/CHANGELOG.md"
   spec.metadata["bug_tracker_uri"] = "#{spec.homepage}/issues"
@@ -81,7 +81,7 @@ Gem::Specification.new do |spec|
     CHANGELOG.md
     LICENSE.md
     README.md
-    sig/rack/openid2.rbs
+    sig/rack/openid.rbs
   ].select { |path| File.exist?(File.join(gemspec_root, path)) }
 
   # Specify which files are part of the released package.
@@ -115,7 +115,7 @@ Gem::Specification.new do |spec|
 
   # Utilities
   spec.add_dependency("rack", ">= 2.2")
-  spec.add_dependency("ruby-openid2", "~> 3.1", ">= 3.1.0")
+  spec.add_dependency("ruby-openid", "~> 3.2")
   spec.add_dependency("version_gem", "~> 1.1", ">= 1.1.17")              # ruby >= 2.2.0
 
   # NOTE: It is preferable to list development dependencies in the gemspec due to increased

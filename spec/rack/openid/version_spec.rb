@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 require "anonymous_loader"
-require "rack-openid2"
+require "rack-openid"
 RSpec.describe Rack::OpenID::Version do
   it_behaves_like "a Version module", described_class
 

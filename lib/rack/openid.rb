@@ -1,7 +1,7 @@
 # External Libraries
 require "rack/request"
 require "rack/utils"
-# Require ruby-openid2 and some of its extensions
+# Require ruby-openid and some of its extensions
 require "openid"
 require "openid/consumer"
 require "openid/extensions/sreg"

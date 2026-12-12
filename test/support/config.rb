@@ -36,5 +36,5 @@ OpenID::Util.logger = TestLogging::LOGGER
 OpenID.fetcher = Rots::Mocks::Fetcher.new(Rots::Mocks::RotsServer.new)
 
 # This library
-require "rack-openid2"
+require "rack-openid"
 require "rack/openid/simple_auth"

@@ -18,6 +18,15 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ## [Unreleased]
 
+### Changed
+
+- The gem is published as `rack-openid` again (2.1.0+), from the
+  `ruby-openid/rack-openid` repository. `rack-openid2` becomes a thin wrapper
+  gem, built from `fwd/rack-openid2/`, that depends on `rack-openid`.
+- Depends on `ruby-openid ~> 3.2` (canonical again) instead of `ruby-openid2`.
+- `lib/rack-openid2.rb` is renamed to `lib/rack-openid.rb`;
+  `lib/rack-openid2.rb` moves to the `rack-openid2` wrapper gem.
+
 ### Added
 
 - Added support for JRuby 10.1 and TruffleRuby 34.0.

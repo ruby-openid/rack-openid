@@ -111,35 +111,35 @@ dependency_conflicts:
   # keep_both is for a broad direct requirement plus a compatible modular narrowing.
   resolve:
     - gem: rubocop-lts
-      direct: rack-openid2.gemspec
+      direct: rack-openid.gemspec
       modular: gemfiles/modular/style.gemfile
       action: remove_modular_gem
-      reason: "rack-openid2.gemspec owns this style dependency."
+      reason: "rack-openid.gemspec owns this style dependency."
     - gem: rubocop-minitest
-      direct: rack-openid2.gemspec
+      direct: rack-openid.gemspec
       modular: gemfiles/modular/style.gemfile
       action: remove_modular_gem
-      reason: "rack-openid2.gemspec owns this style dependency."
+      reason: "rack-openid.gemspec owns this style dependency."
     - gem: rubocop-packaging
-      direct: rack-openid2.gemspec
+      direct: rack-openid.gemspec
       modular: gemfiles/modular/style.gemfile
       action: keep_both
       reason: "The gemspec constrains the compatible version; the modular declaration selects the required fork source."
     - gem: rubocop-packaging
-      direct: rack-openid2.gemspec
+      direct: rack-openid.gemspec
       modular: gemfiles/modular/style_local.gemfile
       action: keep_both
       reason: "The gemspec constrains the compatible version; the local modular declaration selects the required fork source."
     - gem: standard
-      direct: rack-openid2.gemspec
+      direct: rack-openid.gemspec
       modular: gemfiles/modular/style.gemfile
       action: remove_modular_gem
-      reason: "rack-openid2.gemspec owns this style dependency."
+      reason: "rack-openid.gemspec owns this style dependency."
     - gem: yard
-      direct: rack-openid2.gemspec
+      direct: rack-openid.gemspec
       modular: gemfiles/modular/documentation.gemfile
       action: remove_modular_gem
-      reason: "rack-openid2.gemspec owns the documentation dependency."
+      reason: "rack-openid.gemspec owns the documentation dependency."
 # This project's identifying emoji.
 # Used as the leading emoji in the README H1 heading and in the gemspec
 # summary and description. Every gem should have its own unique emoji.
@@ -184,7 +184,7 @@ ruby:
 
 # RubyGems packaging/runtime shape.
 rubygems:
-  # The rack-openid2 package preserves the Rack::OpenID implementation namespace.
+  # The rack-openid package preserves the Rack::OpenID implementation namespace.
   entrypoint_require: rack/openid
   # Published runtime Ruby floor used for generated gemspec metadata and README
   # compatibility text. Omit this to derive the value from the gemspec.
@@ -415,12 +415,12 @@ min_divergence_threshold: ""
 # Hostname used for generated YARD documentation links.
 # Defaults to <gem-name>.<author-email-domain>.
 # ENV override: KJ_YARD_HOST
-yard_host: "rack-openid2.galtzo.com"
+yard_host: "rack-openid.galtzo.com"
 
 # Full URL used for gemspec metadata["homepage_uri"].
-# Defaults to https://rack-openid2.galtzo.com.
+# Defaults to https://rack-openid.galtzo.com.
 # ENV override: KJ_HOMEPAGE_URI
-homepage_uri: "https://rack-openid2.galtzo.com"
+homepage_uri: "https://rack-openid.galtzo.com"
 
 # Template source inventory.
 # The packaged inventory is the canonical kettle-jem project template. It
