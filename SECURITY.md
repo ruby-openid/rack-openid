@@ -2,13 +2,20 @@
 
 ## Supported Versions
 
-| Version | Supported |
-|---------|-----------|
-| 2.x     | ✅         |
-| 1.x     | ❌         |
+| Version  | Supported |
+|----------|-----------|
+| 2.1.latest | ✅         |
 
-## Reporting a Vulnerability
+## Security contact information
 
-Peter Boling is the primary maintainer of this gem. Please find a way
-to [contact him directly](https://railsbling.com/contact) to report the issue. Include as much relevant information as
-possible.
+To report a security vulnerability, please use
+[GitHub Private Vulnerability Reporting](https://github.com/ruby-openid/rack-openid/security/advisories/new).
+GitHub will coordinate the fix and disclosure privately with the maintainers.
+
+## Additional Support
+
+If you are interested in support for versions older than the latest release,
+please consider sponsoring the project / maintainer @ https://liberapay.com/pboling/donate,
+or find other sponsorship links in the [README].
+
+[README]: README.md

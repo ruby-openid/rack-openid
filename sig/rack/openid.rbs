@@ -1,0 +1,19 @@
+module Rack
+  module OpenID
+    module Version
+      VERSION: String
+    end
+    VERSION: String
+  end
+
+  module Version
+    VERSION: String
+  end
+  VERSION: String
+  class OpenID
+    module Version
+      VERSION: String
+    end
+    VERSION: String
+  end
+end

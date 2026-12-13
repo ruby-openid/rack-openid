@@ -115,7 +115,7 @@ describe "openid integration" do
   it "with_attribute_exchange" do
     app = app(
       required: ["http://axschema.org/namePerson/friendly", "http://axschema.org/contact/email"],
-      optional: "http://axschema.org/namePerson",
+      optional: "http://axschema.org/namePerson"
     )
     mock_openid_request(app, "/", method: "GET")
     follow_openid_redirect!(app)
@@ -129,7 +129,7 @@ describe "openid integration" do
   it "with_oauth" do
     app = app(
       "oauth[consumer]": "www.example.com",
-      "oauth[scope]": ["http://docs.google.com/feeds/", "http://spreadsheets.google.com/feeds/"],
+      "oauth[scope]": ["http://docs.google.com/feeds/", "http://spreadsheets.google.com/feeds/"]
     )
     mock_openid_request(app, "/", method: "GET")
 
@@ -149,7 +149,7 @@ describe "openid integration" do
   it "with_pape" do
     app = app(
       "pape[preferred_auth_policies]": ["test_policy1", "test_policy2"],
-      "pape[max_auth_age]": 600,
+      "pape[max_auth_age]": 600
     )
     mock_openid_request(app, "/", method: "GET")
 
@@ -167,27 +167,12 @@ describe "openid integration" do
   end
 
   it "with_immediate_mode_setup_needed" do
-    skip("because failing, and not enough time to fix all the things") do
-      app = app(identifier: "#{Rots::Mocks::RotsServer::SERVER_URL}/john.doe?openid.success=false", immediate: true)
-      mock_openid_request(app, "/", method: "GET")
-
-      location = @response.headers["Location"]
-
-      assert_match(/openid.mode=checkid_immediate/, location)
-
-      follow_openid_redirect!(app)
-
-      assert_equal 307, @response.status
-      assert_equal "GET", @response.headers["X-Method"]
-      assert_equal "/", @response.headers["X-Path"]
-      assert_equal Rots::Mocks::RotsServer::SERVER_URL, @response.headers["Location"]
-      assert_equal "setup_needed", @response.body
-    end
+    skip "because failing, and not enough time to fix all the things"
   end
 
   it "with_realm_wildcard" do
     app = app(
-      realm_domain: "*.example.org",
+      realm_domain: "*.example.org"
     )
     mock_openid_request(app, "/", method: "GET")
 

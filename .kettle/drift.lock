@@ -1,0 +1,69 @@
+{
+  "- gem: rubocop-packaging\ndirect: rack-openid.gemspec": [
+    {
+      "file": ".structuredmerge/kettle-jem.yml",
+      "lines": [
+        123,
+        128
+      ]
+    }
+  ],
+  "action: remove_modular_gem\nreason: \"rack-openid.gemspec owns this style dependency.\"": [
+    {
+      "file": ".structuredmerge/kettle-jem.yml",
+      "lines": [
+        116,
+        121,
+        136
+      ]
+    }
+  ],
+  "config: .licenserc.yaml\nmode: \"check\"": [
+    {
+      "file": ".github/workflows/license-eye.yml",
+      "lines": [
+        49,
+        62
+      ]
+    }
+  ],
+  "direct: rack-openid.gemspec\nmodular: gemfiles/modular/style.gemfile": [
+    {
+      "file": ".structuredmerge/kettle-jem.yml",
+      "lines": [
+        114,
+        119,
+        124,
+        134
+      ]
+    }
+  ],
+  "modular: gemfiles/modular/style.gemfile\naction: remove_modular_gem": [
+    {
+      "file": ".structuredmerge/kettle-jem.yml",
+      "lines": [
+        115,
+        120,
+        135
+      ]
+    }
+  ],
+  "out != \"\" { print > out }\n' \"$bundle\"": [
+    {
+      "file": ".github/workflows/platforms.yml",
+      "lines": [
+        91,
+        120
+      ]
+    }
+  ],
+  "subject=\"$(openssl x509 -in \"$file\" -noout -subject 2>/dev/null || true)\"\nif [ -n \"$subject\" ] && matches \"$subject\"; then": [
+    {
+      "file": ".github/workflows/platforms.yml",
+      "lines": [
+        99,
+        123
+      ]
+    }
+  ]
+}

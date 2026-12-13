@@ -1,56 +1,328 @@
+GIT
+  remote: https://github.com/pboling/rubocop-packaging.git
+  revision: 3539ba858d379740d638566faee9e56b2b854145
+  ref: 3539ba858d379740d638566faee9e56b2b854145
+  specs:
+    rubocop-packaging (0.6.0)
+      lint_roller (~> 1.1.0)
+      rubocop (>= 1.72.1, < 2.0)
+
 PATH
   remote: .
   specs:
-    rack-openid2 (2.0.3)
+    rack-openid (2.1.0)
       rack (>= 2.2)
-      ruby-openid2 (~> 3.1, >= 3.1.0)
-      version_gem (~> 1.1, >= 1.1.4)
+      ruby-openid (~> 3.2)
+      version_gem (~> 1.1, >= 1.1.17)
 
 GEM
-  remote: https://rubygems.org/
+  remote: https://gem.coop/
   specs:
-    ansi (1.6.0)
+    addressable (2.10.0)
+      public_suffix (>= 2.0.2, < 8.0)
+    anonymous_loader (0.1.5)
+      version_gem (~> 1.1, >= 1.1.17)
+    ansi (1.6.1)
+      logger
+    appraisal2 (3.2.9)
+      bundler (>= 1.17.3)
+      rake (>= 10)
+      thor (>= 0.14)
+    appraisal2-rubocop (1.0.8)
+      appraisal2 (>= 3.2.9)
+      rubocop (>= 1.0)
+      version_gem (~> 1.1, >= 1.1.17)
     ast (2.4.3)
+    ast-crispr (8.0.2)
+      ast-merge (= 8.0.2)
+      service_actor (~> 3.9)
+      version_gem (~> 1.1, >= 1.1.17)
+    ast-crispr-markdown-markly (8.0.2)
+      ast-crispr (= 8.0.2)
+      markdown-merge (= 8.0.2)
+      markly-merge (= 8.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+    ast-crispr-ruby-prism (8.0.2)
+      ast-crispr (= 8.0.2)
+      prism-merge (= 8.0.2)
+      tree_haver (= 8.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+    ast-crispr-toml (8.0.2)
+      ast-crispr (= 8.0.2)
+      toml-merge (= 8.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+    ast-merge (8.0.2)
+      benchmark
+      token-resolver (~> 2.0, >= 2.0.4)
+      tree_haver (= 8.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+    ast-template (8.0.2)
+      ast-merge (= 8.0.2)
+      token-resolver (~> 2.0, >= 2.0.10)
+      version_gem (~> 1.1, >= 1.1.17)
+    backports (3.25.3)
     base64 (0.3.0)
+    bash-merge (8.0.2)
+      ast-merge (= 8.0.2)
+      tree_haver (= 8.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
     benchmark (0.5.0)
-    byebug (13.0.0)
-      reline (>= 0.6.0)
-    date (3.5.1)
+    bigdecimal (4.1.3)
+    bundler-audit (0.9.3)
+      bundler (>= 1.2.0)
+      thor (~> 1.0)
+    cgi (0.5.2)
+    citrus (3.0.2)
+    citrus-toml-merge (8.0.2)
+      ast-merge (= 8.0.2)
+      toml-merge (= 8.0.2)
+      toml-rb (~> 4.1)
+      version_gem (~> 1.1, >= 1.1.17)
+    cmdparse (3.0.7)
+    colsole (1.0.1)
+    command_kit (0.6.0)
+    command_kit-completion (0.3.0)
+      command_kit (~> 0.1)
+      completely (~> 0.6)
+    completely (0.8.0)
+      colsole (~> 1.0.0)
+      erb
+      mister_bin (~> 0.7)
+    concurrent-ruby (1.3.8)
+    date (3.7.0)
+    debug (1.11.2)
+      irb (~> 1.10)
+      reline (>= 0.3.8)
+    delegate (0.7.0)
     diff-lcs (1.6.2)
     diffy (3.4.4)
-    docile (1.4.1)
-    io-console (0.8.2)
-    json (2.20.0)
-    kettle-soup-cover (1.1.3)
-      simplecov (~> 0.22)
-      simplecov-cobertura (~> 3.0)
-      simplecov-console (~> 0.9, >= 0.9.3)
-      simplecov-html (~> 0.13, >= 0.13.1)
-      simplecov-lcov (~> 0.8)
+    docopt_ng (0.7.1)
+    dotenv-merge (8.0.2)
+      ast-merge (= 8.0.2)
+      plain-merge (= 8.0.2)
+      tree_haver (= 8.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+    dry-configurable (1.4.0)
+      dry-core (~> 1.0)
+      zeitwerk (~> 2.6)
+    dry-core (1.2.0)
+      concurrent-ruby (~> 1.0)
+      logger
+      zeitwerk (~> 2.6)
+    dry-inflector (1.3.1)
+    dry-initializer (3.2.0)
+    dry-logic (1.6.1)
+      bigdecimal
+      concurrent-ruby (~> 1.0)
+      dry-core (~> 1.1)
+      zeitwerk (~> 2.6)
+    dry-schema (1.17.0)
+      concurrent-ruby (~> 1.0)
+      dry-configurable (~> 1.0, >= 1.0.1)
+      dry-core (~> 1.1)
+      dry-initializer (~> 3.2)
+      dry-logic (~> 1.6)
+      dry-types (~> 1.9, >= 1.9.1)
+      zeitwerk (~> 2.6)
+    dry-types (1.9.2)
+      bigdecimal (>= 3.0)
+      concurrent-ruby (~> 1.0)
+      dry-core (~> 1.0)
+      dry-inflector (~> 1.0)
+      dry-logic (~> 1.4)
+      zeitwerk (~> 2.6)
+    emoji_regex (15.0.0)
+    erb (6.1.0)
+    gem_bench (2.0.8)
+      bundler (>= 1.14)
+      version_gem (~> 1.1, >= 1.1.17)
+    geom2d (0.5.0)
+    gitmoji-regex (2.0.19)
+      version_gem (~> 1.1, >= 1.1.17)
+    hexapdf (1.12.0)
+      cmdparse (~> 3.0, >= 3.0.3)
+      geom2d (~> 0.4, >= 0.4.1)
+      openssl (>= 2.2.1)
+      stringio (>= 3.0.8)
+      strscan (>= 3.1.2)
+    io-console (0.9.6)
+    irb (1.19.0)
+      pp (>= 0.6.0)
+      prism (>= 1.3.0)
+      rdoc (>= 4.0.0)
+      reline (>= 0.4.2)
+    json (3.3.0)
+    json-merge (8.0.2)
+      ast-merge (= 8.0.2)
+      tree_haver (= 8.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+    kettle-changelog (1.0.28)
+      ast-crispr-markdown-markly (>= 7.1.1, < 9)
+      kettle-dev (~> 3.1, >= 3.1.44)
+      version_gem (~> 1.1, >= 1.1.17)
+    kettle-deps-floor (0.1.8)
+      kettle-changelog (~> 1.0, >= 1.0.28)
+      kettle-dev (~> 3.1, >= 3.1.44)
+      kettle-ndjson (~> 0.1, >= 0.1.27)
+      prism (>= 1.3)
+      version_gem (~> 1.1, >= 1.1.17)
+    kettle-dev (3.1.47)
+      emoji_regex (>= 15.0)
+      kettle-gha-pins (~> 0.3, >= 0.3.25)
+      kettle-ndjson (~> 0.1, >= 0.1.29)
+      kettle-rb (~> 0.1, >= 0.1.26)
+      kettle-test (~> 2.0, >= 2.0.34)
+      ruby-progressbar (~> 1.13)
+      tty-progressbar (~> 0.18)
+      version_gem (~> 1.1, >= 1.1.17)
+    kettle-family (1.3.79)
+      ast-crispr (>= 7.1.11, < 9)
+      ast-crispr-ruby-prism (>= 7.1.10, < 9)
+      ast-crispr-toml (>= 7.1.11, < 9)
+      command_kit (~> 0.6)
+      command_kit-completion (~> 0.1)
+      kettle-changelog (~> 1.0, >= 1.0.28)
+      kettle-deps-floor (~> 0.1, >= 0.1.8)
+      kettle-dev (~> 3.1, >= 3.1.47)
+      kettle-gha-pins (~> 0.3, >= 0.3.25)
+      kettle-jem (>= 7.1.28, < 9)
+      kettle-ndjson (~> 0.1, >= 0.1.29)
+      kettle-test (~> 2.0, >= 2.0.34)
+      psych-merge (>= 7.1.4, < 9)
+      toml-merge (>= 7.1.11, < 9)
+      tsort (~> 0.2)
+      tty-screen (~> 0.8)
+      unicode-display_width (~> 2.6)
+      version_gem (~> 1.1, >= 1.1.17)
+    kettle-gha-pins (0.3.25)
+      kettle-ndjson (~> 0.1, >= 0.1.23)
+      ruby-progressbar (~> 1.13)
+      tty-progressbar (~> 0.18)
+      version_gem (~> 1.1, >= 1.1.17)
+    kettle-jem (8.0.2)
+      addressable (>= 2.8, < 3)
+      ast-crispr-markdown-markly (~> 8.0)
+      ast-crispr-ruby-prism (~> 8.0)
+      ast-merge (~> 8.0)
+      ast-template (~> 8.0)
+      bash-merge (~> 8.0)
+      citrus-toml-merge (~> 8.0)
+      dotenv-merge (~> 8.0)
+      json-merge (~> 8.0)
+      kettle-changelog (~> 1.0, >= 1.0.28)
+      kettle-deps-floor (~> 0.1, >= 0.1.0)
+      kettle-dev (~> 3.1, >= 3.1.45)
+      kettle-gha-pins (~> 0.3, >= 0.3.14)
+      kettle-ndjson (~> 0.1, >= 0.1.13)
+      kettle-rb (~> 0.1, >= 0.1.19)
+      markdown-merge (~> 8.0)
+      markly-merge (~> 8.0)
+      parslet (~> 2.0)
+      prism-merge (~> 8.0)
+      psych-merge (~> 8.0)
+      rbs (>= 3.10)
+      rbs-merge (~> 8.0)
+      ruby-merge (~> 8.0)
+      token-resolver (~> 2.0, >= 2.0.20)
+      toml-merge (~> 8.0)
+      toml-rb (~> 4.2)
+      tree_haver (~> 8.0)
+      version_gem (~> 1.1, >= 1.1.17)
+      yaml-merge (~> 8.0)
+    kettle-ndjson (0.1.29)
+      version_gem (~> 1.1, >= 1.1.17)
+    kettle-rb (0.1.26)
+    kettle-soup-cover (3.0.21)
+      kettle-wash (~> 0.1, >= 0.1.17)
+      simplecov (>= 1.0)
+      simplecov-cobertura (>= 4.0)
+      simplecov-console (~> 0.9, >= 0.9.5)
       simplecov-rcov (~> 0.3, >= 0.3.7)
-      simplecov_json_formatter (~> 0.1, >= 0.1.4)
-      version_gem (~> 1.1, >= 1.1.9)
-    language_server-protocol (3.17.0.5)
+      simplecov_lcov_formatter (~> 0.9, >= 0.9.0)
+      version_gem (~> 1.1, >= 1.1.17)
+    kettle-test (2.0.34)
+      appraisal2 (~> 3.0, >= 3.0.6)
+      backports (~> 3.0)
+      kettle-ndjson (~> 0.1, >= 0.1.27)
+      rspec (~> 3.0)
+      rspec-block_is_expected (~> 1.0, >= 1.0.6)
+      rspec-pending_for (~> 0.1, >= 0.1.20)
+      rspec-stubbed_env (~> 1.0, >= 1.0.20)
+      rspec_junit_formatter (~> 0.6)
+      silent_stream (~> 1.0, >= 1.0.12)
+      timecop-rspec (~> 1.0, >= 1.0.3)
+      turbo_tests2 (>= 4.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+    kettle-wash (0.1.19)
+      version_gem (~> 1.1, >= 1.1.17)
+    kramdown (2.6.1)
+      rexml (>= 3.4.4)
+    kramdown-parser-gfm (1.1.0)
+      kramdown (~> 2.0)
+    language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
     logger (1.7.0)
+    markdown-merge (8.0.2)
+      ast-merge (= 8.0.2)
+      tree_haver (= 8.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+    markly (0.19.0)
+    markly-merge (8.0.2)
+      markdown-merge (= 8.0.2)
+      markly (~> 0.9)
+      version_gem (~> 1.1, >= 1.1.17)
+    mini_portile2 (2.8.9)
     minitest (5.27.0)
     minitest-focus (1.4.1)
       minitest (> 5.0)
     minitest-rg (5.4.0)
       minitest (>= 5.0, < 7)
+    mister_bin (0.9.0)
+      colsole (~> 1.0.0)
+      docopt_ng (~> 0.7.1)
+      reline (~> 0.6)
+    mutex_m (0.3.0)
+    nokogiri (1.19.7)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
+    nokogiri (1.19.7-x86_64-linux-gnu)
+      racc (~> 1.4)
+    nomono (1.1.24)
+      version_gem (~> 1.1, >= 1.1.17)
     openssl (4.0.2)
     optparse (0.8.1)
     ostruct (0.6.3)
     parallel (1.28.0)
-    parser (3.3.11.1)
+    parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    prism (1.9.0)
-    psych (5.4.0)
+    parslet (2.0.0)
+    plain-merge (8.0.2)
+      ast-merge (= 8.0.2)
+      tree_haver (= 8.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+    pp (0.6.4)
+      prettyprint
+    prettyprint (0.2.1)
+    prism (2.3.0)
+    prism (2.3.0-x86_64-linux-gnu)
+    prism-merge (8.0.2)
+      ast-merge (= 8.0.2)
+      prism (~> 2.1)
+      ruby-merge (= 8.0.2)
+      tree_haver (= 8.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+    psych (5.5.3)
       date
       stringio
+    psych-merge (8.0.2)
+      ast-merge (= 8.0.2)
+      tree_haver (= 8.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+      yaml-merge (= 8.0.2)
+    public_suffix (7.1.0)
     racc (1.8.1)
-    rack (3.2.6)
+    rack (3.2.9)
     rack-session (2.1.2)
       base64 (>= 0.1.0)
       rack (>= 3.0.0)
@@ -58,12 +330,34 @@ GEM
       rack (>= 3)
     rainbow (3.1.1)
     rake (13.4.2)
-    regexp_parser (2.12.0)
-    reline (0.6.3)
+    rake-compiler-dock (1.12.0)
+    rb_sys (0.9.130)
+      rake-compiler-dock (= 1.12.0)
+    rbs (4.3.0)
+      logger
+      prism (>= 1.6.0)
+      tsort
+    rbs-merge (8.0.2)
+      ast-merge (= 8.0.2)
+      rbs (>= 3.10)
+      tree_haver (= 8.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+    rdoc (7.2.0)
+      erb
+      psych (>= 4.0.0)
+      tsort
+    reek (6.6.0)
+      dry-schema (~> 1.13)
+      logger (~> 1.6)
+      parser (~> 3.3.0)
+      rainbow (~> 3.0)
+      rexml (~> 3.1)
+    regexp_parser (2.13.4)
+    reline (0.7.0)
       io-console (~> 0.5)
-    require_bench (1.0.4)
+    require_bench (1.0.6)
       version_gem (>= 1.1.3, < 4)
-    rexml (3.4.4)
+    rexml (3.4.7)
     rots (1.0.0)
       date
       openssl
@@ -76,8 +370,29 @@ GEM
       version_gem (~> 1.1, >= 1.1.4)
       webrick
       yaml (~> 0.3)
-    rubocop (1.87.0)
-      json (~> 2.3)
+    rspec (3.13.2)
+      rspec-core (~> 3.13.0)
+      rspec-expectations (~> 3.13.0)
+      rspec-mocks (~> 3.13.0)
+    rspec-block_is_expected (1.0.6)
+    rspec-core (3.13.7)
+      rspec-support (~> 3.13.0)
+    rspec-expectations (3.13.6)
+      diff-lcs (>= 1.2.0, < 2.0)
+      rspec-support (~> 3.13.0)
+    rspec-mocks (3.13.9)
+      diff-lcs (>= 1.2.0, < 2.0)
+      rspec-support (~> 3.13.0)
+    rspec-pending_for (0.1.31)
+      rspec-core (~> 3.0)
+      ruby_engine (~> 2.0)
+      ruby_version (~> 1.0)
+    rspec-stubbed_env (1.0.21)
+    rspec-support (3.13.8)
+    rspec_junit_formatter (0.8.0)
+      rspec-core (>= 3.13, < 4)
+    rubocop (1.91.0)
+      json (>= 2.3)
       language_server-protocol (~> 3.17.0.2)
       lint_roller (~> 1.1.0)
       parallel (>= 1.10)
@@ -87,9 +402,19 @@ GEM
       rubocop-ast (>= 1.49.0, < 2.0)
       ruby-progressbar (~> 1.7)
       unicode-display_width (>= 2.4.0, < 4.0)
-    rubocop-ast (1.49.1)
+    rubocop-ast (1.54.0)
+      ast (~> 2.4)
       parser (>= 3.3.7.2)
-      prism (~> 1.7)
+      prism (>= 1.7)
+      racc
+    rubocop-capybara (2.23.0)
+      lint_roller (~> 1.1)
+      rubocop (~> 1.81)
+    rubocop-env (0.1.0)
+      rubocop
+    rubocop-factory_bot (2.28.0)
+      lint_roller (~> 1.1)
+      rubocop (~> 1.72, >= 1.72.1)
     rubocop-gradual (0.4.0)
       benchmark
       diff-lcs (>= 1.2.0, < 2.0)
@@ -97,19 +422,33 @@ GEM
       parallel (~> 1.10)
       rainbow (>= 2.2.2, < 4.0)
       rubocop (~> 1.0)
-    rubocop-lts (18.4.1)
-      rubocop-ruby2_7 (~> 3.0, >= 3.0.1)
-      standard-rubocop-lts (~> 2.0, >= 2.0.3)
-      version_gem (~> 1.1, >= 1.1.13)
+    rubocop-lts (18.4.3)
+      rubocop-ruby2_7 (~> 3.0, >= 3.0.7)
+      standard-rubocop-lts (~> 2.0, >= 2.0.13)
+      version_gem (~> 1.1, >= 1.1.15)
+    rubocop-lts-rspec (1.0.8)
+      rubocop (~> 1.84, >= 1.84.2)
+      rubocop-env (~> 0.1, >= 0.1.0)
+      rubocop-factory_bot (~> 2.28, >= 2.28.0)
+      rubocop-rspec (~> 3.9, >= 3.9.0)
+      rubocop-rspec-extra (~> 0.3, >= 0.3.0)
+      standard (~> 1.54, >= 1.54.0)
+      standard-rspec (~> 0.5, >= 0.5.0)
+      version_gem (~> 1.1, >= 1.1.15)
+    rubocop-lts-ruby (0.1.7)
+      lint_roller (~> 1.1)
+      rubocop (>= 1.72.1, < 2.0)
+      version_gem (~> 1.1, >= 1.1.15)
     rubocop-md (2.0.4)
       lint_roller (~> 1.1)
       rubocop (>= 1.72.1)
-    rubocop-minitest (0.39.1)
+    rubocop-minitest (0.41.0)
       lint_roller (~> 1.1)
-      rubocop (>= 1.75.0, < 2.0)
+      rubocop (>= 1.89.0, < 2.0)
       rubocop-ast (>= 1.38.0, < 2.0)
-    rubocop-packaging (0.6.0)
-      lint_roller (~> 1.1.0)
+    rubocop-on-rbs (2.2.0)
+      lint_roller (~> 1.1)
+      rbs (~> 4.0)
       rubocop (>= 1.72.1, < 2.0)
     rubocop-performance (1.26.1)
       lint_roller (~> 1.1)
@@ -118,40 +457,65 @@ GEM
     rubocop-rake (0.7.1)
       lint_roller (~> 1.1)
       rubocop (>= 1.72.1)
-    rubocop-ruby2_7 (3.0.5)
+    rubocop-rspec (3.10.2)
+      lint_roller (~> 1.1)
+      regexp_parser (>= 2.0)
+      rubocop (~> 1.86, >= 1.86.2)
+    rubocop-rspec-extra (0.3.0)
+      lint_roller (~> 1.1)
+      rubocop (>= 1.72.1, < 2.0)
+    rubocop-rspec_rails (2.33.0)
+      lint_roller (~> 1.1)
+      rubocop (~> 1.89)
+      rubocop-rspec (~> 3.5)
+    rubocop-ruby2_7 (3.0.9)
       rubocop-gradual (~> 0.3, >= 0.3.6)
       rubocop-md (~> 2.0, >= 2.0.4)
       rubocop-rake (~> 0.7, >= 0.7.1)
       rubocop-thread_safety (~> 0.7, >= 0.7.3)
-      standard-rubocop-lts (~> 2.0, >= 2.0.3)
-      version_gem (~> 1.1, >= 1.1.13)
-    rubocop-thread_safety (0.7.3)
+      standard-rubocop-lts (~> 2.0, >= 2.0.15)
+      version_gem (~> 1.1, >= 1.1.15)
+    rubocop-thread_safety (0.8.0)
       lint_roller (~> 1.1)
-      rubocop (~> 1.72, >= 1.72.1)
+      rubocop (~> 1.89)
       rubocop-ast (>= 1.44.0, < 2.0)
+    ruby-merge (8.0.2)
+      ast-merge (= 8.0.2)
+      tree_haver (= 8.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+    ruby-openid (3.2.0)
+      logger (>= 1.4)
+      rexml (>= 3.2.5)
+      version_gem (~> 1.1, >= 1.1.17)
     ruby-openid2 (3.1.0)
       version_gem (~> 1.1, >= 1.1.4)
     ruby-progressbar (1.13.0)
-    simplecov (0.22.0)
-      docile (~> 1.1)
-      simplecov-html (~> 0.11)
-      simplecov_json_formatter (~> 0.1)
-    simplecov-cobertura (3.2.0)
+    ruby_engine (2.0.3)
+    ruby_version (1.0.3)
+    runtime_groups (0.1.7)
+      version_gem (~> 1.1, >= 1.1.17)
+    service_actor (3.9.4)
+      zeitwerk (>= 1.0)
+    silent_stream (1.0.14)
+      logger (~> 1.2)
+      version_gem (>= 1.1.8, < 3)
+    simplecov (1.3.2)
+    simplecov-cobertura (4.0.0)
       rexml
-      simplecov (~> 0.19)
+      simplecov (~> 1.0)
     simplecov-console (0.9.5)
       ansi
       simplecov
       terminal-table
-    simplecov-html (0.13.2)
-    simplecov-lcov (0.9.0)
     simplecov-rcov (0.3.7)
       simplecov (>= 0.4.1)
-    simplecov_json_formatter (0.1.4)
-    standard (1.55.0)
+    simplecov_lcov_formatter (0.9.0)
+      simplecov (>= 0.18)
+    sorbet-runtime (0.6.13757)
+    standard (1.57.0)
       language_server-protocol (~> 3.17.0.2)
       lint_roller (~> 1.0)
-      rubocop (~> 1.87.0)
+      rubocop (~> 1.91.0)
       standard-custom (~> 1.0.0)
       standard-performance (~> 1.8)
     standard-custom (1.0.2)
@@ -160,48 +524,365 @@ GEM
     standard-performance (1.9.0)
       lint_roller (~> 1.1)
       rubocop-performance (~> 1.26.0)
-    standard-rubocop-lts (2.0.9)
+    standard-rspec (0.5.1)
+      lint_roller (>= 1.0)
+      rubocop-capybara (~> 2.23)
+      rubocop-factory_bot (~> 2.27)
+      rubocop-rspec (~> 3.9)
+      rubocop-rspec_rails (~> 2.31)
+    standard-rubocop-lts (2.0.15)
+      rubocop-lts-ruby (~> 0.1, >= 0.1.4)
       standard (~> 1.54, >= 1.54.0)
       standard-custom (~> 1.0, >= 1.0.2)
       standard-performance (~> 1.9, >= 1.9.0)
-      version_gem (~> 1.1, >= 1.1.13)
+      version_gem (~> 1.1, >= 1.1.15)
+    stone_checksums (1.0.13)
+      version_gem (~> 1.1, >= 1.1.17)
     stringio (3.2.0)
-    terminal-table (4.0.0)
+    strings-ansi (0.2.0)
+    strscan (3.1.9)
+    structuredmerge-core (0.5.0)
+      rb_sys (>= 0.9.130, < 0.10)
+      sorbet-runtime (~> 0.6)
+      version_gem (~> 1.1, >= 1.1.17)
+    terminal-table (4.1.0)
       unicode-display_width (>= 1.1.1, < 4)
-    unicode-display_width (3.2.0)
-      unicode-emoji (~> 4.1)
-    unicode-emoji (4.2.0)
-    version_gem (1.1.13)
+    thor (1.5.0)
+    timecop (0.9.12)
+    timecop-rspec (1.0.4)
+      delegate (~> 0.1)
+      rspec (~> 3.0)
+      timecop (>= 0.7, < 1)
+    token-resolver (2.0.23)
+      parslet (~> 2.0)
+      version_gem (~> 1.1, >= 1.1.17)
+    toml-merge (8.0.2)
+      ast-merge (= 8.0.2)
+      tree_haver (= 8.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+    toml-rb (4.2.2)
+      citrus (~> 3.0, > 3.0)
+      racc (~> 1.7)
+    tree_haver (8.0.2)
+      citrus (~> 3.0)
+      parslet (~> 2.0)
+      structuredmerge-core (~> 0.5)
+      tree_sitter_language_pack (>= 1.17.0, < 3)
+      version_gem (~> 1.1, >= 1.1.17)
+    tree_sitter_language_pack (2.1.1)
+      rb_sys (>= 0.9.130, < 0.10)
+      sorbet-runtime (~> 0.6)
+    tree_sitter_language_pack (2.1.1-x86_64-linux)
+      sorbet-runtime (~> 0.6)
+    tsort (0.2.0)
+    tty-cursor (0.7.1)
+    tty-progressbar (0.18.3)
+      strings-ansi (~> 0.2)
+      tty-cursor (~> 0.7)
+      tty-screen (~> 0.8)
+      unicode-display_width (>= 1.6, < 3.0)
+    tty-screen (0.8.2)
+    turbo_tests2 (4.0.4)
+      kettle-ndjson (~> 0.1, >= 0.1.24)
+      rspec (>= 3.10)
+      runtime_groups (~> 0.1, >= 0.1.6)
+      version_gem (~> 1.1, >= 1.1.17)
+    unicode-display_width (2.6.0)
+    version_gem (1.1.17)
     webrick (1.9.2)
     yaml (0.4.0)
-    yard (0.9.44)
+    yaml-converter (0.2.10)
+      hexapdf (>= 1.8, < 2)
+      kramdown (>= 2.4, < 3)
+      kramdown-parser-gfm (~> 1.1)
+      version_gem (~> 1.1, >= 1.1.17)
+    yaml-merge (8.0.2)
+      ast-merge (= 8.0.2)
+      tree_haver (= 8.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+    yard (0.9.47)
+    yard-fence (0.9.13)
+      rdoc (>= 6.11, < 8)
+      version_gem (~> 1.1, >= 1.1.17)
+      yard (~> 0.9, >= 0.9.37)
+    yard-galtzo (0.1.1)
+      version_gem (~> 1.1, >= 1.1.17)
+      yard (>= 0.9.34, < 1.0)
     yard-junk (0.1.0)
       benchmark
       ostruct
       rainbow
       yard
+    yard-lint (1.15.0)
+      yard (~> 0.9)
+      zeitwerk (~> 2.6)
+    yard-relative_markdown_links (0.6.0)
+      nokogiri (>= 1.14.3, < 2)
+    yard-timekeeper (0.2.13)
+      version_gem (~> 1.1, >= 1.1.17)
+    yard-yaml (0.2.6)
+      version_gem (~> 1.1, >= 1.1.15)
+      yaml-converter (~> 0.2)
+    zeitwerk (2.8.3)
 
 PLATFORMS
-  ruby
+  x86_64-linux
 
 DEPENDENCIES
-  byebug (>= 11)
-  kettle-soup-cover (~> 1.0, >= 1.0.2)
+  addressable (>= 2.10.0, < 3)
+  anonymous_loader (~> 0.1, >= 0.1.5)
+  appraisal2 (~> 3.2, >= 3.2.9)
+  appraisal2-rubocop (~> 1.0, >= 1.0.8)
+  benchmark (~> 0.5, >= 0.5.0)
+  bundler-audit (~> 0.9.3)
+  cgi (~> 0.5)
+  debug (>= 1.11.2)
+  erb (~> 6.0, >= 6.0.7)
+  gem_bench (~> 2.0, >= 2.0.8)
+  gitmoji-regex (~> 2.0, >= 2.0.19)
+  irb (~> 1.17)
+  kettle-changelog (~> 1.0, >= 1.0.28)
+  kettle-dev (~> 3.1, >= 3.1.47)
+  kettle-family (~> 1.3, >= 1.3.79)
+  kettle-soup-cover (~> 3.0, >= 3.0.21)
+  kettle-test (~> 2.0, >= 2.0.34)
+  kramdown (~> 2.6, >= 2.6.1)
+  kramdown-parser-gfm (~> 1.1)
   logger (~> 1.6, >= 1.6.1)
   minitest (>= 5, < 6)
   minitest-focus (~> 1.4)
   minitest-rg (>= 5)
-  rack-openid2!
+  mutex_m (~> 0.2)
+  nomono (~> 1.1, >= 1.1.24)
+  ostruct (~> 0.6, >= 0.6.1)
+  rack-openid!
   rack-session (>= 2)
-  rake (>= 13)
-  require_bench (~> 1.0, >= 1.0.4)
+  rake (~> 13.0)
+  rbs (>= 4.3.0)
+  reek (~> 6.6, >= 6.6.0)
+  require_bench (~> 1.0, >= 1.0.6)
   rots (~> 1.0)
+  rubocop-gradual (~> 0.4, >= 0.4.0)
   rubocop-lts (~> 18.2, >= 18.2.1)
+  rubocop-lts-rspec (~> 1.0, >= 1.0.8)
   rubocop-minitest (~> 0.36)
-  rubocop-packaging (~> 0.5, >= 0.5.2)
+  rubocop-on-rbs (~> 2.2, >= 2.2.0)
+  rubocop-packaging (~> 0.5, >= 0.5.2, >= 0)!
+  rubocop-ruby2_7 (~> 3.0, >= 3.0.7)
+  ruby-progressbar (~> 1.13)
   standard (>= 1.35.1)
+  stone_checksums (~> 1.0, >= 1.0.13)
+  stringio (>= 3.2.0)
+  turbo_tests2 (~> 4.0, >= 4.0.4)
+  webrick (~> 1.9)
+  yaml-converter (~> 0.2, >= 0.2.10)
   yard (~> 0.9, >= 0.9.34)
-  yard-junk (~> 0.0)
+  yard-fence (~> 0.9, >= 0.9.13)
+  yard-galtzo (~> 0.1, >= 0.1.1)
+  yard-junk (~> 0.1, >= 0.1.0)
+  yard-lint (~> 1.15, >= 1.15.0)
+  yard-relative_markdown_links (~> 0.6)
+  yard-timekeeper (~> 0.2, >= 0.2.13)
+  yard-yaml (~> 0.2, >= 0.2.6)
+
+CHECKSUMS
+  addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
+  anonymous_loader (0.1.5) sha256=c96a4a1b5f49f320037fae63e931ac15b3823686e4f0ee6f24f75a0ade4227cb
+  ansi (1.6.1) sha256=0465a830a375a15f513096d7bbc1ff9fd49e5db94b6c598e5c25e63d1f3e55a9
+  appraisal2 (3.2.9) sha256=0d4605c24cd9e5a85a44dcc8d8a156285578a8347cca42fe1132743be48e573b
+  appraisal2-rubocop (1.0.8) sha256=17fe50a2469b5be11014c6fd773b8da163fc97ac7a72fa642c6c2da0a0500825
+  ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
+  ast-crispr (8.0.2) sha256=d60a25e3a14cdb147341423760fdb27ea7f035be656326ae74eb54cceb042734
+  ast-crispr-markdown-markly (8.0.2) sha256=c1a37467e5d292dceb8f2e7f98effefc0e516264d6c8549c74be046ac7983d31
+  ast-crispr-ruby-prism (8.0.2) sha256=0aa62b0dd974eec4966a05ae8ecc4098a5b35a744f941a73054383d1a3bc3ebc
+  ast-crispr-toml (8.0.2) sha256=819458999d4ed2d82cabeddb6ab1d0bc2613f4a52676487d124de87fef2bb748
+  ast-merge (8.0.2) sha256=b9c9973ec2dd494cd5dc4190c35a8966a164fc367514b863d6c590a648f42bb8
+  ast-template (8.0.2) sha256=01bb4f3d90dead86064d298579afb8c0de0d7a5272e73ddd5123d0981cadf759
+  backports (3.25.3) sha256=94298d32dc3c40ca15633b54e282780b49e2db0c045f602ea1907e4f63a17235
+  base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
+  bash-merge (8.0.2) sha256=08896a060b0b8ffabcb79423c1b3ffd87886da991b451981ecc318e815c4e360
+  benchmark (0.5.0) sha256=465df122341aedcb81a2a24b4d3bd19b6c67c1530713fd533f3ff034e419236c
+  bigdecimal (4.1.3) sha256=61ebe1e5e559bdc3cc6f2c0ee7f427321fc838f59611c294356eb04d6e21cf66
+  bundler (4.1.1) sha256=7a76aebebc2e476cbc1e11314200d7fe83c7398d6930f1d048e4d3dd2d0e93e3
+  bundler-audit (0.9.3) sha256=81c8766c71e47d0d28a0f98c7eed028539f21a6ea3cd8f685eb6f42333c9b4e9
+  cgi (0.5.2) sha256=61ca30298171190fd4fa0d8018e57ada456eae9b7a2b78526debf7f0a0e6f8bb
+  citrus (3.0.2) sha256=4ec2412fc389ad186735f4baee1460f7900a8e130ffe3f216b30d4f9c684f650
+  citrus-toml-merge (8.0.2) sha256=02d5e6fc9fd90145e7de9326582a418e96f4e30e0b5f908da7f7511b83b82b85
+  cmdparse (3.0.7) sha256=f7c5cace10bec6abf853370ae095e4b97a84ed9d847b3fb38f41cc4fbc950739
+  colsole (1.0.1) sha256=7632a300ace2db877c024ffe413c684954cf37e41264b75ace9f456c9d657b02
+  command_kit (0.6.0) sha256=e57f29cf5aee4f571c210041d910ff87f85749e42dfe75139c57cc93d84afa90
+  command_kit-completion (0.3.0) sha256=d9c498555125bcdd0c9d869f2a64a25a2f0205102a7f28c81c7937ae633ea737
+  completely (0.8.0) sha256=e493cd5d84805f47917a41f277ecbfe5f35363bed670be5a957d3acaed8c6c5e
+  concurrent-ruby (1.3.8) sha256=b2f1be836e968ccc78ccfce277ea79c72a88633f22306782c16ff23fb415d1e1
+  date (3.7.0) sha256=8676f1f164308c4c8f93d7123559f3b7ac05663e91d19787b1b511d7fa78cbd0
+  debug (1.11.2) sha256=8f124b8f1811a1f02b28087fea6febd663176311ff378e148fbdffbcf001b894
+  delegate (0.7.0) sha256=058f1193d20bed3dbff99a2158564e3d397e808809fea4e9b256ad22bd9ea805
+  diff-lcs (1.6.2) sha256=9ae0d2cba7d4df3075fe8cd8602a8604993efc0dfa934cff568969efb1909962
+  diffy (3.4.4) sha256=79384ab5ca82d0e115b2771f0961e27c164c456074bd2ec46b637ebf7b6e47e3
+  docopt_ng (0.7.1) sha256=a024148ee4fa3ab1a8a04411aa4370f39cf2b446e63562097d418b7974a15667
+  dotenv-merge (8.0.2) sha256=8d16d22a74908ac4cd423516f15a005f5a62ab5702bd71c283a70eaf0acbb366
+  dry-configurable (1.4.0) sha256=e35d1b5f3c081753ef361f564919db79000f32cfa6f20ee3a3ba5921b41b73ce
+  dry-core (1.2.0) sha256=0cc5a7da88df397f153947eeeae42e876e999c1e30900f3c536fb173854e96a1
+  dry-inflector (1.3.1) sha256=7fb0c2bb04f67638f25c52e7ba39ab435d922a3a5c3cd196120f63accb682dcc
+  dry-initializer (3.2.0) sha256=37d59798f912dc0a1efe14a4db4a9306989007b302dcd5f25d0a2a20c166c4e3
+  dry-logic (1.6.1) sha256=3cea14d2108b62f1a99d20b993dff3a5c365136a3995202fd33d9a163baedd31
+  dry-schema (1.17.0) sha256=404b448f4266998795b88edcd9f5dc51af798d8b3831cc6f60da5a1af8d5faa1
+  dry-types (1.9.2) sha256=c52d3d6bdb0269fc299c44a7d9d5fcd736a63b393e2459b38728d9736b7df164
+  emoji_regex (15.0.0) sha256=a508b2c0bee561169564e0aec96085020c900520d335e5533fd8e78e59493829
+  erb (6.1.0) sha256=23b3069b7da84f36519eb4a18f40bb8e79b98efa9afacdaaf19e39eff350037b
+  gem_bench (2.0.8) sha256=b7a46b3b5cda1949678d6375292137793fd620e1cbea8d843d55cc12b1289a40
+  geom2d (0.5.0) sha256=8e96336f4fcddfe5d7858b225744f6198b271b87d5ad5063fe07d6c01efbfb98
+  gitmoji-regex (2.0.19) sha256=c4b01f86e675cfc1a3e469c4cf42cf0d4f1d721c792f24ea4079639550eb07fe
+  hexapdf (1.12.0) sha256=3078b62cc7e7e247ab277d0371a14323715ed3c5061ca9f35793c4498650ec49
+  io-console (0.9.6) sha256=1df4aee1622ab6666cd0a5ae5ad9ccc77bddd32d6c3a325fa452011ef1e4b9c1
+  irb (1.19.0) sha256=55ee56acbdd6c9fe06a2e6909f46a24e5c41f45f16906bab04e8049cf46f1d27
+  json (3.3.0) sha256=94cf56d788d6c3f7728e8e8d8d1a33f6423f8497a65239c0710dd6a3320f4a0a
+  json-merge (8.0.2) sha256=4828ed5d54c1a85efa99def34f08e402701a157cd5456d08b43f396bf2bde474
+  kettle-changelog (1.0.28) sha256=d3eb20e2d64e5f0e3686cdfee2275623ef54d57a4ef50d53de0f38790fc1daeb
+  kettle-deps-floor (0.1.8) sha256=69583745399bbbb6be4676842f9eea682e33da79f2ab5775aa42b73711efe308
+  kettle-dev (3.1.47) sha256=c6cb63e66690f77b1926165a70ae7f3c8d0f2203aa1d944b5145d16a272ef5c9
+  kettle-family (1.3.79) sha256=4330ee48a0124f8e1a86a4735b6fe3500e9f90cbf05109ef2b430de09d0bf77c
+  kettle-gha-pins (0.3.25) sha256=1f4651c2c4554273902d92aa23b87b1f5c3f4ef05093b76188a50ae2e90234ae
+  kettle-jem (8.0.2) sha256=936c9ac75be77a1e4a7e336881a3ab2cc49abf73930fb008d2bd8a12fbeac5a1
+  kettle-ndjson (0.1.29) sha256=48203226c3f97d0ecb34c72bb46b968bd69866f43a4cf8845e3a76d24248724e
+  kettle-rb (0.1.26) sha256=e1b7696be644be878ac83dd8ceb6d9465b3eefec6803fbb07ff56ddf48d28df6
+  kettle-soup-cover (3.0.21) sha256=85705efbef40eda2042bebde5aa5f220dd65265b76b3e62ddd0bfd6990c62bad
+  kettle-test (2.0.34) sha256=be234cb5832ea8ad1b3ad86481cd5851ae0e2a9e400e9faae20fd873c1e0735e
+  kettle-wash (0.1.19) sha256=d6ff6a1263e43456dbacfe93b05825ac593d5f79527b0b1fdbd27bf2f348e736
+  kramdown (2.6.1) sha256=fbef3479b69c875aacb118dde77a40d6cc3a91e2c1d505a4c3f3f9e92d142641
+  kramdown-parser-gfm (1.1.0) sha256=fb39745516427d2988543bf01fc4cf0ab1149476382393e0e9c48592f6581729
+  language_server-protocol (3.17.0.6) sha256=5ef2c0c138f8267e1bc631d3328347d354f96724b0af22f2c79516120443b7f0
+  lint_roller (1.1.0) sha256=2c0c845b632a7d172cb849cc90c1bce937a28c5c8ccccb50dfd46a485003cc87
+  logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
+  markdown-merge (8.0.2) sha256=c6bceb43c8e2e31d4c23a49c50114ae0308c32446b84badc2f93b86b98002d31
+  markly (0.19.0) sha256=cd2c0e86eaf3660ed2a3a94104877f8bd41adda78e7c295c017d03de0d4044ca
+  markly-merge (8.0.2) sha256=bad83472c5212c2790d7dd2b276a4868fe74b498529bd7f6aa936b2c45fe3b07
+  mini_portile2 (2.8.9) sha256=0cd7c7f824e010c072e33f68bc02d85a00aeb6fce05bb4819c03dfd3c140c289
+  minitest (5.27.0) sha256=2d3b17f8a36fe7801c1adcffdbc38233b938eb0b4966e97a6739055a45fa77d5
+  minitest-focus (1.4.1) sha256=394517cbe2dcb2d992d8ffc41a3b2b6315777a4daa69239de4fefe7110dd810e
+  minitest-rg (5.4.0) sha256=54d42bb8ce876381245be5866f3c1dd704ef79c06ba5c9ff280c0aa28c56effb
+  mister_bin (0.9.0) sha256=624fe401db4faf1978e84c17e0b320827697a13a6cba4fe656001269079be7d3
+  mutex_m (0.3.0) sha256=cfcb04ac16b69c4813777022fdceda24e9f798e48092a2b817eb4c0a782b0751
+  nokogiri (1.19.7) sha256=abe94507c54cb18f872777b16bdca4aad32b1abdc4c52fe843f1c80fbdf992b8
+  nokogiri (1.19.7-x86_64-linux-gnu) sha256=25865ccb462f714e712fdf8906fde07849cb6704a808e3d629d75baa5af5dd3b
+  nomono (1.1.24) sha256=f6b0da7c91c7f39476c3ea618cb0faa2ba4d601c6ff474524a5905f9acada16b
+  openssl (4.0.2) sha256=1037ad2868ae58df9ad917891c0c0f9815a1172f6846d4bcdd508e4c2ee747c2
+  optparse (0.8.1) sha256=42bea10d53907ccff4f080a69991441d611fbf8733b60ed1ce9ee365ce03bd1a
+  ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
+  parallel (1.28.0) sha256=33e6de1484baf2524792d178b0913fc8eb94c628d6cfe45599ad4458c638c970
+  parser (3.3.14.0) sha256=62f8f76af7b919425ee2d811880e9dcb8011ab40bfd59970dfb583141697e58f
+  parslet (2.0.0) sha256=d45130695d39b43d7e6a91f4d2ec66b388a8d822bae38de9b4de9a5fbde1f606
+  plain-merge (8.0.2) sha256=aa88182025e5a3d79bb14e81d77dd7772fbba053ef3ec77eccddba323b58a9ad
+  pp (0.6.4) sha256=dfcb0fce700c41456265922884f9fe195d7fbb0674a3578e6c0f69588e82b570
+  prettyprint (0.2.1) sha256=d555d57ea6d7cf001d4774b693546a6bd88bec1e778ddffb5c60b68ceec4b7d4
+  prism (2.3.0) sha256=1a12f07cfc8627ae13036759d3b02347752badaadd596a2e98b88d12f38d3ad3
+  prism (2.3.0-x86_64-linux-gnu) sha256=c8773b11d91c60c8dd93d5933fe964cea754b0450dfa968456fa559bb8653839
+  prism-merge (8.0.2) sha256=8a50cc3806a55d98b93f2f68af28119db77eb682b2cffe15e4cbf9092dc8bd9b
+  psych (5.5.3) sha256=25269280aa07352173825e473fe9f8e6f4c5c9f7e0fdf39e22e2ddd6a707487a
+  psych-merge (8.0.2) sha256=7500a370e9f94f97219bd70946b578bcecc3565115d5943a6cfa54d093c89b0c
+  public_suffix (7.1.0) sha256=065ce917c650e71ed3b79f29f950cc64bcec8bf360baf664e0d850a8f3d79db9
+  racc (1.8.1) sha256=4a7f6929691dbec8b5209a0b373bc2614882b55fc5d2e447a21aaa691303d62f
+  rack (3.2.9) sha256=8235c1d08f0c461bedcff4413bbeba888173e5b09e1332ae951c98f0ee460dcc
+  rack-openid (2.1.0)
+  rack-session (2.1.2) sha256=595434f8c0c3473ae7d7ac56ecda6cc6dfd9d37c0b2b5255330aa1576967ffe8
+  rackup (2.3.1) sha256=6c79c26753778e90983761d677a48937ee3192b3ffef6bc963c0950f94688868
+  rainbow (3.1.1) sha256=039491aa3a89f42efa1d6dec2fc4e62ede96eb6acd95e52f1ad581182b79bc6a
+  rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
+  rake-compiler-dock (1.12.0) sha256=f13205c2738f3d2053afcd03491a9e4541b22a59a0bfc53fc8bc883bd8188023
+  rb_sys (0.9.130) sha256=7d486d99c1da02635515deaf9860fc5aea90bb4ab2589b2deec7fdc7d3548615
+  rbs (4.3.0) sha256=b8d2b93b10b13599251ffc47545773b10856ca42be83b1339c743e28ed4c9ee0
+  rbs-merge (8.0.2) sha256=ca82dacf93f9284aac386ffb27b9c3a08de4ec31b74ccac265450faed1446f41
+  rdoc (7.2.0) sha256=8650f76cd4009c3b54955eb5d7e3a075c60a57276766ebf36f9085e8c9f23192
+  reek (6.6.0) sha256=5e55592c98adc7d4f6815d69e8783b6eab00797d3fdcbd0327c876ec3893c2fd
+  regexp_parser (2.13.4) sha256=1d0547814f57e6f00946957bd0ca201bc42f42cfb08eee89df60998aedcd8a3b
+  reline (0.7.0) sha256=5b012d8e55dbf9d450f12bde2cf7d15ff546ae80b3f8f3b30e570d431815583d
+  require_bench (1.0.6) sha256=c7304b1401384e2d20399c810f5d41efd9286969cb36dd723ad6deab8d03a0e6
+  rexml (3.4.7) sha256=b54f660eccf6bde386725e01292b2e9552d522a14750021034656444b8f31618
+  rots (1.0.0) sha256=47494b5d04dec8fbee44234b90945b2f38972dfcddab670a05448ae0e19d0a6a
+  rspec (3.13.2) sha256=206284a08ad798e61f86d7ca3e376718d52c0bc944626b2349266f239f820587
+  rspec-block_is_expected (1.0.6) sha256=bbad3dc30eba93becf4dcb3fd1bff5f37f6e212ab5cbf6132c07edba6ff74282
+  rspec-core (3.13.7) sha256=c64ff16d9788119805cbc6a3f4b6d87cc22417c2d25976a3330de136896b5469
+  rspec-expectations (3.13.6) sha256=bf538ca6d367ff5b0d85a87fdb5c0c6038f2cd1308a0eeba07476caa02d22f35
+  rspec-mocks (3.13.9) sha256=ea5c7ff3054a6098ca6039aacef80aec69d5a8a3ef80be8fc88337359b672a30
+  rspec-pending_for (0.1.31) sha256=fe24b6017aab7223f7d7525ccb10eaef30c705cf23e0bc14cee0a941f5d909e0
+  rspec-stubbed_env (1.0.21) sha256=add7fd6fc0b29e23bc9c7b60688d3d9efecc76002ef151c57c9513840ca52802
+  rspec-support (3.13.8) sha256=e4160030309b7e3e9d9863dfe720a35dfcc577162f5402cd68fc8c5258a0ffd6
+  rspec_junit_formatter (0.8.0) sha256=2c505d4a79713d298bc8361532cc3eb3427d9279ffe3f8ceeeeeb72ffc279a20
+  rubocop (1.91.0) sha256=9c82b7bf391c5d7e3798c5b9996e22a1fe3bd7468e351dfdeb96140c058296d0
+  rubocop-ast (1.54.0) sha256=11f7cadec54e593e905b1bb78f2b28bdd4b8e13b34cb82fe49c876e3dd5008c1
+  rubocop-capybara (2.23.0) sha256=f9ea1ba3a7561ee8e88cf76fc378ce517ce5327155f305ee7b5c2500e5aee357
+  rubocop-env (0.1.0) sha256=5ab9a259e71822bf514c8e900a9b68cc2f74ccc87d5493efcd03213f3068e718
+  rubocop-factory_bot (2.28.0) sha256=4b17fc02124444173317e131759d195b0d762844a71a29fe8139c1105d92f0cb
+  rubocop-gradual (0.4.0) sha256=9c7e584e6fef6c2539266a193a4572c970c22f99046fd6b0305bdde6228f96ad
+  rubocop-lts (18.4.3) sha256=7899217b6990a20bf3d6a81326dd3bc2a9ea78cad82af3d3137871b06150a733
+  rubocop-lts-rspec (1.0.8) sha256=3e23cf40e31f23771e5dcdc9169601e6f69fb92ec88033fc591be9216a8a254f
+  rubocop-lts-ruby (0.1.7) sha256=581150e40788d86f52d41546978a28b6d2f30af5df02f1ffae90f3141f07b12e
+  rubocop-md (2.0.4) sha256=0d076b6b5e99dea2ddc928c4bd702497decb9a8400da7808091e02ebcafcfb93
+  rubocop-minitest (0.41.0) sha256=c15bfe00134a30c8a00ce670b07ecc80440455ba277b8682cf0d515c98ee7426
+  rubocop-on-rbs (2.2.0) sha256=a78c1fa10fd9d78e26a9de67e9428a1ef6b5dc3b61e3db69e201222ccd588cf5
+  rubocop-packaging (0.6.0)
+  rubocop-performance (1.26.1) sha256=cd19b936ff196df85829d264b522fd4f98b6c89ad271fa52744a8c11b8f71834
+  rubocop-rake (0.7.1) sha256=3797f2b6810c3e9df7376c26d5f44f3475eda59eb1adc38e6f62ecf027cbae4d
+  rubocop-rspec (3.10.2) sha256=0b3e2ecc592cd10ecbf0095bb58d1e357905276e069643523cc19eb7495f65e2
+  rubocop-rspec-extra (0.3.0) sha256=ee4b6484d0332a0d23c4a465eeb607e41888eb3d4ed479f850b9f5212514f787
+  rubocop-rspec_rails (2.33.0) sha256=669e0a7a9a5fca6d6ccaf853ac65b5b8bdfde3519f604616f2c5278cbf565689
+  rubocop-ruby2_7 (3.0.9) sha256=cef00652b334bcca4b18d93e9acf6091ebbc21e2a8529603a2aa4334646f8821
+  rubocop-thread_safety (0.8.0) sha256=71fe5e7894fb9acfbd4c2dcd394feabc35bd690f75b0bc846e1504d9e31f9034
+  ruby-merge (8.0.2) sha256=9d55c7f850091d68024e2394b6b74c7bd93b37e95a22ec412a7141882f001d06
+  ruby-openid (3.2.0)
+  ruby-openid2 (3.1.0) sha256=716c7e101162654380d5520fd377a71bc67d85c8f8ccc8f9cf53dca001c896c6
+  ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
+  ruby_engine (2.0.3) sha256=ca2ae7def8cfcdc2bfb6a186d36d5d59c8b403245dc0256c3802b767fa278aaa
+  ruby_version (1.0.3) sha256=5930f9950746b7e6c973184398ee364ee7440b170fef7922b9f5cdf317f1ccb5
+  runtime_groups (0.1.7) sha256=3ee39b36fa0c560ad93ad608b3d422071e56f2aeaee58805df3acbd88f7b27df
+  service_actor (3.9.4) sha256=e63b523630b9a7e62959b2a90113b08d2565b5de9c148557b281ef847c9539ce
+  silent_stream (1.0.14) sha256=8b369bc114550e2e77db7a350a77ff3c01924ca704ce4aedb69f721682fee6e4
+  simplecov (1.3.2) sha256=2a22ec1759f1b8db60881a2e038758956fc69ef93ed669be0bde0678de6d0e85
+  simplecov-cobertura (4.0.0) sha256=e4fb3159b1ecea545b44f5452a8611305323e78ad23eae8aed35924d072e01ea
+  simplecov-console (0.9.5) sha256=b1108bcfff5f210143e2b8301698c367b01586f20d25a73e95475a5df6fc6ff6
+  simplecov-rcov (0.3.7) sha256=372f50bf6df6b6350b7d0c840f2f8bdabe021861a43c26877b747c9ac96139fc
+  simplecov_lcov_formatter (0.9.0) sha256=4c1839bb31dcf7a8f7a6474c94ed228aa03b994e9dd5e1965e58b4121b049bed
+  sorbet-runtime (0.6.13757) sha256=54137c16160caa2956886651601b28d7c51a06f9981ef7897621ded3f525174f
+  standard (1.57.0) sha256=4a65ea92421fbaf77fb54da91e16093cf79b335b8f62c35aaa3dd714c8592858
+  standard-custom (1.0.2) sha256=424adc84179a074f1a2a309bb9cf7cd6bfdb2b6541f20c6bf9436c0ba22a652b
+  standard-performance (1.9.0) sha256=49483d31be448292951d80e5e67cdcb576c2502103c7b40aec6f1b6e9c88e3f2
+  standard-rspec (0.5.1) sha256=94c6a0c94f6d303867df5cc403a0d4994cf0d72973e86c0a0c82e3b89843989a
+  standard-rubocop-lts (2.0.15) sha256=d5a521a2f6fb78a7a8e784c739bb6b73654682045a00a2043c65cc4d13aed777
+  stone_checksums (1.0.13) sha256=d8f8ea6527b10ca2daa7dd0f8da4f805a7596b77169e9060eb77821a518728aa
+  stringio (3.2.0) sha256=c37cb2e58b4ffbd33fe5cd948c05934af997b36e0b6ca6fdf43afa234cf222e1
+  strings-ansi (0.2.0) sha256=90262d760ea4a94cc2ae8d58205277a343409c288cbe7c29416b1826bd511c88
+  strscan (3.1.9) sha256=7a4ce10f896bad36a3cacf414b6e62cbfb86e0aa3ef22e5ab599e0102137b14d
+  structuredmerge-core (0.5.0) sha256=1728d65b0202cb89f545c2b58ce12f6e48aaa8d6c4738d1ad9af4333d83ed9ef
+  terminal-table (4.1.0) sha256=420b206116f1c8c68719814100ed760c57c61e12ae250f973a904b55f45c3266
+  thor (1.5.0) sha256=e3a9e55fe857e44859ce104a84675ab6e8cd59c650a49106a05f55f136425e73
+  timecop (0.9.12) sha256=f6848df2b1c54a3a4172db519f00c5cccd8e7ca91670f7940217b67f998b6ce7
+  timecop-rspec (1.0.4) sha256=1735a6f5802f34894c2a93163b8913f2d857fdd40ee6ffd90fcd9b42e2fe4826
+  token-resolver (2.0.23) sha256=8fa7991e6f53b826e737913d781def6bf1a4e437e4406b5d139a3d2a7c4e8e78
+  toml-merge (8.0.2) sha256=f1833b7a0efb3a7ce4133982f17f1a1349bd88cc11e5ccfa874be3fefd2eebf5
+  toml-rb (4.2.2) sha256=b41cf36117bafab84c72017697ab49fe49a065e2bcfa6dffb704389fb7b0a60a
+  tree_haver (8.0.2) sha256=9d018f957958491ea5afba1dd4e31f7726ad7a327f5705b750d4801d2786e8ef
+  tree_sitter_language_pack (2.1.1) sha256=b726a719949b2e0c7397bf7c69d87446e14e670229ac08e50914e60879768c13
+  tree_sitter_language_pack (2.1.1-x86_64-linux) sha256=84cafed66d40b2b5f4c33fa083f8d0d2b314bce35e9757814384ddde8b1eb13b
+  tsort (0.2.0) sha256=9650a793f6859a43b6641671278f79cfead60ac714148aabe4e3f0060480089f
+  tty-cursor (0.7.1) sha256=79534185e6a777888d88628b14b6a1fdf5154a603f285f80b1753e1908e0bf48
+  tty-progressbar (0.18.3) sha256=6cbb4260e55e74a9180d502143eb6a467d2c8e51bf5f3c9509fb5cacc3d4a5f6
+  tty-screen (0.8.2) sha256=c090652115beae764336c28802d633f204fb84da93c6a968aa5d8e319e819b50
+  turbo_tests2 (4.0.4) sha256=df5d1178afc467f2b5b91e64ba371fbb9b8bc51afb611bb0f168a27beb89768a
+  unicode-display_width (2.6.0) sha256=12279874bba6d5e4d2728cef814b19197dbb10d7a7837a869bab65da943b7f5a
+  version_gem (1.1.17) sha256=70420b9675fbb77a7e7e7eb8ed6580dd4dd25be53b1454c1a79cc18f3c5a8dfd
+  webrick (1.9.2) sha256=beb4a15fc474defed24a3bda4ffd88a490d517c9e4e6118c3edce59e45864131
+  yaml (0.4.0) sha256=240e69d1e6ce3584d6085978719a0faa6218ae426e034d8f9b02fb54d3471942
+  yaml-converter (0.2.10) sha256=4a63ff3b9be2b3552fc22d262e0401650e266493076823adb79d391f713781b0
+  yaml-merge (8.0.2) sha256=84104e12c469c7decc6a5a447a12e531c9674d280b94c2b174042cc763e5242e
+  yard (0.9.47) sha256=5da92c42b3846ba34185dc70c78d3be5396d2d62f59521b59674e65a1c33af1f
+  yard-fence (0.9.13) sha256=24cfeaaa5e0e2f39c2dff1b1d9c0e3f8042e88621309b730884025587be1cda1
+  yard-galtzo (0.1.1) sha256=5e71cb7f301441a66a1b3fcb52d3f15896741ca64eef6d949c3fcd60cabfd1ac
+  yard-junk (0.1.0) sha256=e85fe2ec1afa47313decd333447b53458cb1ed49b510b70015fdc3041a94bcdd
+  yard-lint (1.15.0) sha256=e96da1b8cd052c5af09616db7729c7e9aa651a984c63ea322f55c9e422e52480
+  yard-relative_markdown_links (0.6.0) sha256=3e5ffa85cbad9bac70bee5421774b190fb25d3bdf489323a5b3534f647d1a70e
+  yard-timekeeper (0.2.13) sha256=10f7a8b1e0c466e3c59b799897543f3edf6e96a99f4406556825000cf5bffb06
+  yard-yaml (0.2.6) sha256=4d4ecb669655403766c1167e4bdaab0a3921a66f263f1fb0ace9d6ea4699cb1c
+  zeitwerk (2.8.3) sha256=2c85125a8467ce069e20123d1e709a08955c9d29c118c25b46b7b7fafdbb92e5
 
 BUNDLED WITH
-   2.4.22
+  4.1.1
