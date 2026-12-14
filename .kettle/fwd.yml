@@ -3,6 +3,8 @@
 # The canonical gem name and entrypoint come from this repo's gemspec.
 fwd:
   rack-openid2:
+    authors: ["Peter H. Boling"]
+    canonical_namespace: Rack::OpenID
     canonical_requirement: "~> 2.1"
     namespaces: []
     require_paths: auto
