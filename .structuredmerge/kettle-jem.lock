@@ -791,7 +791,7 @@ files:
   Rakefile:
     recipe: template_source_application_Rakefile
     action: write
-    dest_sha256: 0ea8d3977cd7225a8dd8566d0e45f4e6a6c02c9bef8d7ea8c14e8260adcaedd8
+    dest_sha256: 945fc1acd8ee4af416624ba4902e4042de7c0b6fb6b6fae92e40eafc870e0fb8
     input_fingerprint: 3942ca40c407825964b9999f29b290bffcdbe8c7cae9db47414cb5ef7e5a7073
     template_sources:
     - Rakefile.example
